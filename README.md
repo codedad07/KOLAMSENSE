@@ -38,3 +38,7 @@ python clean_and_resave_images.py
 python train_cnn.py
 # 4. Analyze a new image
 python analyze_kolam.py
+
+
+
+https://youtu.be/Tmn6uTC78W8
